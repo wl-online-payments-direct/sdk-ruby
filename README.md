@@ -79,8 +79,8 @@ The SDK comes with an agent skill for AI coding agents such as Claude Code, Code
 
 The skill for this version is available:
 
-* online, as plain Markdown for agents: https://raw.githubusercontent.com/wl-online-payments-direct/sdk-ruby/12.0.0/skills/worldline-direct/SKILL.md
-* online, on GitHub: https://github.com/wl-online-payments-direct/sdk-ruby/blob/12.0.0/skills/worldline-direct/SKILL.md
+* online, as plain Markdown for agents: https://raw.githubusercontent.com/wl-online-payments-direct/sdk-ruby/12.0.1/skills/worldline-direct/SKILL.md
+* online, on GitHub: https://github.com/wl-online-payments-direct/sdk-ruby/blob/12.0.1/skills/worldline-direct/SKILL.md
 * in the installed gem: `skills/worldline-direct/` in the gem folder, e.g. `vendor/bundle/ruby/<ruby version>/gems/onlinepayments-sdk-ruby-<version>/skills/worldline-direct/` when Bundler installs into `vendor/bundle`. `bundle info onlinepayments-sdk-ruby --path` prints the gem folder; without Bundler, `gem contents onlinepayments-sdk-ruby | grep SKILL.md` prints the path of the skill.
 * in this repository: `skills/worldline-direct/`
 
@@ -89,7 +89,7 @@ To make your agent use it, add this to the `AGENTS.md` or `CLAUDE.md` file of yo
 ```
 For the Worldline Direct integration (onlinepayments-sdk-ruby), read and follow the agent skill
 skills/worldline-direct/SKILL.md in the folder of the installed onlinepayments-sdk-ruby gem (bundle info onlinepayments-sdk-ruby --path)
-(online: https://raw.githubusercontent.com/wl-online-payments-direct/sdk-ruby/12.0.0/skills/worldline-direct/SKILL.md)
+(online: https://raw.githubusercontent.com/wl-online-payments-direct/sdk-ruby/12.0.1/skills/worldline-direct/SKILL.md)
 Use the code shown in the skill; do not write SDK calls from memory.
 ```
 

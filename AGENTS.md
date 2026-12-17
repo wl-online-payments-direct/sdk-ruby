@@ -7,9 +7,9 @@ for this SDK version first and use the code it shows. Do not write SDK calls fro
 
 - In this gem: `skills/worldline-direct/SKILL.md`
   (gem folder: `bundle info onlinepayments-sdk-ruby --path`)
-- Online: https://raw.githubusercontent.com/wl-online-payments-direct/sdk-ruby/12.0.0/skills/worldline-direct/SKILL.md
+- Online: https://raw.githubusercontent.com/wl-online-payments-direct/sdk-ruby/12.0.1/skills/worldline-direct/SKILL.md
 
-The skill matches SDK version 12.0.0. If your installed version is different, use the skill
+The skill matches SDK version 12.0.1. If your installed version is different, use the skill
 from your installed gem.
 
 ## Working on this SDK
